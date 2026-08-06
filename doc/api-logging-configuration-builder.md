@@ -73,12 +73,12 @@ As we are using `org.apache.logging.log4j` dependency which itself provides its 
 
 ### Client Initialization with Custom Logger
 
-The following example uses the `LoggerFactory.getLogger` to get the underlying log4j implementation from the project's build path for BokuDirectPaymentsApiClient initialization.
+The following example uses the `LoggerFactory.getLogger` to get the underlying log4j implementation from the project's build path for BokuClient initialization.
 
 ```java
 package examples;
 
-import com.boku.gbapi4stage.BokuDirectPaymentsApiClient;
+import com.boku.gbapi4stage.BokuClient;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.slf4j.event.Level;
@@ -87,7 +87,7 @@ public class App {
     private static final Logger CUSTOM_LOGGER = LoggerFactory.getLogger(App.class);
 
     public static void main(String[] args) {
-        BokuDirectPaymentsApiClient client = new BokuDirectPaymentsApiClient.Builder()
+        BokuClient client = new BokuClient.Builder()
             .loggingConfig(builder -> builder
                 .logger(CUSTOM_LOGGER)
                 .level(Level.DEBUG)

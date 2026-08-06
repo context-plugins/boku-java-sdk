@@ -24,10 +24,10 @@ To configure the SDK to use a proxy server, initialize the proxy configuration d
 ## Usage Example
 
 ```java
-import com.boku.gbapi4stage.BokuDirectPaymentsApiClient;
+import com.boku.gbapi4stage.BokuClient;
 import com.boku.gbapi4stage.http.client.HttpProxyConfiguration;
 
-BokuDirectPaymentsApiClient client = new BokuDirectPaymentsApiClient.Builder()
+BokuClient client = new BokuClient.Builder()
   .httpClientConfig(configBuilder -> configBuilder
       .proxyConfig(new HttpProxyConfiguration.Builder("http://localhost",
           8080).auth("username", "password")))

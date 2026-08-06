@@ -13,7 +13,7 @@ The following parameters are configurable for the API Client:
 The API client can be initialized as follows:
 
 ```java
-import com.boku.gbapi4stage.BokuDirectPaymentsApiClient;
+import com.boku.gbapi4stage.BokuClient;
 import com.boku.gbapi4stage.Environment;
 import com.boku.gbapi4stage.exceptions.ApiException;
 import com.boku.gbapi4stage.http.response.ApiResponse;
@@ -22,7 +22,7 @@ import org.slf4j.event.Level;
 
 public class Program {
     public static void main(String[] args) {
-        BokuDirectPaymentsApiClient client = new BokuDirectPaymentsApiClient.Builder()
+        BokuClient client = new BokuClient.Builder()
             .loggingConfig(builder -> builder
                     .level(Level.DEBUG)
                     .requestConfig(logConfigBuilder -> logConfigBuilder.body(true))
